@@ -83,7 +83,6 @@ MISSING_SCHOOLS = [
         city="Nicosia",
         formatted_address="Lakatamia, Nicosia, Cyprus",
         phone_e164="+35799644403",
-        website="http://www.georgioudrivingschool.com",
     ),
     _make(
         name="Avramis Driving School",
@@ -114,7 +113,6 @@ MISSING_SCHOOLS = [
         city="Nicosia",
         formatted_address="43 Arch. Kyprianou, Agios Pavlos, Nicosia, Cyprus",
         phone_e164="+35799626806",
-        website="http://www.koullis.com.cy",
     ),
     _make(
         name="Σχολή Οδηγών Πάμπος",
@@ -125,7 +123,6 @@ MISSING_SCHOOLS = [
         city="Nicosia",
         formatted_address="Pythagoras 7, Nicosia, Cyprus",
         phone_e164="+35799637083",
-        website="http://www.pambosdrivingschool.com",
     ),
     # ── LIMASSOL ───────────────────────────────────────────────────────────
     _make(
@@ -287,7 +284,6 @@ MISSING_SCHOOLS = [
         lon=33.6358,
         city="Larnaca",
         formatted_address="Pandoras 24, Larnaca, Cyprus",
-        website="https://larnacadrivingschool.com",
     ),
     # ── PAPHOS ─────────────────────────────────────────────────────────────
     _make(
@@ -318,7 +314,6 @@ MISSING_SCHOOLS = [
         lon=32.4203,
         city="Paphos",
         formatted_address="Neapoleos 74, 8020 Paphos, Cyprus",
-        website="https://drivingschoolpaphos.com",
     ),
     # ── PARALIMNI ──────────────────────────────────────────────────────────
     _make(
