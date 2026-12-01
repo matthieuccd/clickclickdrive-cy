@@ -1,0 +1,13 @@
+## A Perfect Score and Hundreds of Happy Drivers
+
+If you ask around Larnaca about driving schools, the name Panikkos Iakovou comes up a lot. This school sits on El Alamein street in the 6025 area of the city, and it has built a strong name over the years. A 5.0 rating from 661 reviews is not something you see every day. That kind of score, across that many people, tells you something real.
+
+For those of us who live here, word of mouth matters more than any ad. And the word on Panikkos Iakovou is good. Six hundred and sixty-one reviews is a large number for a local school. It means students kept coming back to leave a note, and what they left was five stars. New drivers, nervous drivers, people who failed elsewhere. All kinds. That pattern is hard to fake.
+
+The school is open Monday through Friday from 7 in the morning until 7 in the evening. On Saturdays, hours run from 8 in the morning to 3 in the afternoon. Sunday is a rest day, so plan around that. The long weekday window is helpful if you work or study, since you can fit a lesson in early before your day starts, or later when things wind down. If you want to reach them directly, the phone number is +357 99 925082. There is no website at the moment, so a phone call is your best first step.
+
+Location-wise, El Alamein is a familiar road for most Larnaca residents. It is not tucked away in a hard-to-find spot. Getting there by car or on foot is straightforward, which matters when you are still a learner and every trip feels like an event. Starting your lessons at a place you can reach without stress is a small but real comfort.
+
+What you will not find here is a flashy website with bold promises. What you will find, based on what the community says, is a school that does its job well and treats students with patience. For first-time drivers in particular, that patience makes a big difference. Learning to drive in a city like Larnaca, with its roundabouts and busy coastal roads, takes time. A good instructor who does not rush you is worth a lot.
+
+If Panikkos Iakovou does not feel like the right match after your first call, you can also look at [Charalambos Driving School](/en/driving-schools/charalambos-driving-school-larnaca-d58e7d), which is another option in the city. For a full list of schools across Larnaca, the [Larnaca driving schools page](/en/driving-schools/larnaca) gives you a clear picture of what is available. And if you want to search across all of Cyprus, the [main homepage](/en) is the place to start. But if a perfect rating and a deep pool of local reviews carry weight with you, Panikkos Iakovou is hard to look past.

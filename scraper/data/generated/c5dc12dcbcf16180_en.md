@@ -1,0 +1,13 @@
+## A Perfect Score and a Local Feel: Mr Driver in Limassol
+
+If you are looking for a driving school in Limassol, Mr Driver is a name that comes up with a clean, simple record. It holds a 5.0 rating from nine reviews on Google. That is a small pool of reviews, yes, but every single one gave full marks. That kind of consistency means something. You can browse other options on the [Limassol driving schools page](/en/driving-schools/limassol) if you want to compare before making a call.
+
+The school is based at Petrou Tsiriou 14b, in the 3085 area of Limassol. It is not a big flashy operation with a website or a fancy online booking system. There is no site to click through, so if you want details about pricing, lesson types, or instructor background, you will need to call them directly on +35725731888. Some people find that refreshing. You speak to a real person, ask your questions, and get straight answers.
+
+Opening hours run Monday to Friday, with a morning block from 8:30 to 13:00 and an afternoon block from 15:00 to 17:30. Wednesday is the exception. On that day, only the morning hours apply, and the school closes at 13:00. Saturday and Sunday are closed. So if you work full-time during the week, you may need to think about whether these hours suit your schedule. The afternoon slots on four days do give some room, but it is worth checking before you commit.
+
+Because there is no website, it is hard to say what categories of licence they cover or what their lesson structure looks like. What the reviews do suggest is that students left feeling good about the experience. Nine people who cared enough to leave a rating all gave the top score. In a city where driving schools can vary a lot in quality, that track record, small as it is, stands out. If you have had a bad run with another school, this might be the change you need.
+
+Mr Driver sits in a city with plenty of choice. If you want to see what came before on our local list, take a look at [LDS](/en/driving-schools/lds-44896a), another Limassol school worth knowing about. Or if you want to keep browsing after this one, [Andy's Driving School](/en/driving-schools/andy-s-driving-school-96dce9) is next on the list. And if you are still early in your search and want a full picture of what is available across Cyprus, the [DrivingSchools.cy homepage](/en) is the best place to start.
+
+For a school with no web presence, Mr Driver makes a quiet but solid case for itself. Pick up the phone, ask your questions, and see if the hours and the approach work for you. Sometimes the simplest option turns out to be the right one.

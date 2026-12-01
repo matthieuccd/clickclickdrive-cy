@@ -1,0 +1,13 @@
+## Koufalis Driving School, Limassol
+
+If you are looking for a driving school on Agias Fylaxeos in Limassol, Koufalis Driving School is one option worth a look. It sits in a busy part of the city, easy to reach whether you live nearby or commute in from other areas. The school holds a perfect 5.0 rating, based on 4 reviews so far. That number of reviews is small, but the score is clean. No complaints, no average marks pulling things down.
+
+The office is open Monday to Thursday from 8:00 in the morning until 1:00 in the afternoon, then again from 3:00 to 6:00 in the evening. On Friday the morning session starts a little later, at 9:00, and runs until 1:00, with the afternoon slot staying the same. Saturday and Sunday the school is closed. Those split hours are common for driving schools here in Cyprus, and they suit people who have school or work in the middle of the day. If you need to book a lesson or ask a question, you can call them directly on +357 25 383 000.
+
+There is no website for the school at the moment, which means you cannot browse lesson prices or read through a course outline before you pick up the phone. That might feel like a small hurdle if you like to do your research online first. But many local schools here in Limassol still run on word of mouth and phone calls, and that is not always a bad thing. A direct conversation can tell you more than a webpage sometimes.
+
+Because the review count is still low, it is hard to say much about the day-to-day experience inside the school. What the reviews do suggest is that the people who have trained there left happy. If you know anyone who has taken lessons at Koufalis, asking them directly would give you a clearer picture than any rating can.
+
+Limassol has a good range of schools to choose from across the city. If you want to compare options before you decide, you can browse the full [Limassol driving schools list](/en/driving-schools/limassol) or head to the [Cyprus driving schools homepage](/en) to search by area. If you are also looking at schools nearby, [Andy's Driving School](/en/driving-schools/andy-s-driving-school-96dce9) is another option in the city, and [Leonidas Tsappas Driving School](/en/driving-schools/leonidas-tsappas-driving-school-ce144e) is worth checking as well.
+
+Koufalis Driving School is a small operation with a solid early reputation. It may not have a flashy online presence, but the hours are practical, the location is central, and the people who have reviewed it gave it top marks. If you are based near Agias Fylaxeos or just want a school with a personal feel, it is a reasonable place to start your search.

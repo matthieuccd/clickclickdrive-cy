@@ -109,7 +109,8 @@ export function buildLocalBusinessJsonLd(
       longitude: school.location.lon,
     },
   };
-  if (school.phone_e164) data.telephone = school.phone_e164;
+  const phones = [school.phone_e164, school.phone2_e164].filter(Boolean);
+  if (phones.length > 0) data.telephone = phones.length > 1 ? phones : phones[0];
   if (school.website) data.sameAs = [school.website];
   const schemaHours = convertOpeningHours(school.opening_hours);
   if (schemaHours.length > 0) {

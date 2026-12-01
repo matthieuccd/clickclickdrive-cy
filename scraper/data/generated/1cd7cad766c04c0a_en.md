@@ -1,0 +1,13 @@
+## A Local School With a Family Name Behind It
+
+If you live in [Limassol](/en) and you are looking for a driving school, you have plenty of options. One name that comes up in the Mesa Gitonia area is Andronicou Andreas & Irini Driving School. It sits at 16A Arch. Kyprianou Street, which puts it in a fairly central part of the city. For many learners, that kind of location matters. You do not want to travel far just to get to your lesson.
+
+The school carries a family feel from the very name. Andreas and Irini are personal names, and that suggests a small, owner-run operation rather than a big chain. In Cyprus, that is quite common with driving schools, and many learners actually prefer it. You tend to get more direct contact with the people running the place. You can call them on +35725722915 to ask about prices, schedules, or anything else before you commit.
+
+One thing to be honest about: there is no public rating for this school yet. No reviews have come in through the sources we checked. That is neither a good nor a bad sign on its own. It could mean the school is newer, or simply that its students have not left online feedback. It does mean you will need to do a little more legwork. Call ahead, ask for a trial lesson if they offer one, and talk to anyone you know in Mesa Gitonia who may have used them. Word of mouth still counts for a lot in this city.
+
+Opening hours are not listed publicly at the moment. That is worth checking directly with the school before you plan your week around them. Many driving schools in Cyprus keep flexible hours to fit around working adults and students, but you will want to confirm that for yourself. When you call, it is a good idea to ask about weekend slots too, since those tend to fill up fast.
+
+If you want to compare your options before deciding, you can browse the full [Limassol driving schools list](/en/driving-schools/limassol) to see what else is available across the city. Nearby on that list you will find [Achillis Driving School](/en/driving-schools/achillis-driving-school-8cb2a3), which might be worth a look if Andronicou Andreas & Irini does not quite fit your needs. You can also check [Andronicou Kokos Driving School](/en/driving-schools/andronicou-kokos-driving-school-6e3321) as another option in the same city.
+
+The honest picture here is this: Andronicou Andreas & Irini Driving School is a local outfit in a good spot in Limassol, with a phone number you can use right now. The lack of reviews means you cannot lean on other people's experience yet. So give them a call, ask your questions, and judge from that first contact. That conversation will tell you quite a bit about whether this is the right school for you.

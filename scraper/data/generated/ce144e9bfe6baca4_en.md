@@ -1,0 +1,13 @@
+## A Local Look at Leonidas Tsappas Driving School in Limassol
+
+If you are hunting for a driving school in Limassol, the name Leonidas Tsappas Driving School might already have come up in your search. It sits on Nikou Nikolaidi, a street most Limassol locals know well, and it carries a perfect 5.0 rating on Google. Yes, five out of five. Only three reviews have been left so far, so take that score with a small grain of salt, but the fact that every single person who reviewed it gave full marks is still a good sign.
+
+The school runs Monday to Friday from 8 in the morning until 8 at night. That is a long window, which matters if you work during the day and need to squeeze in a lesson after your shift. On Saturdays the doors are open from 8 until 4 in the afternoon. Sundays are closed, so plan around that. For a school of this kind, those hours are solid. You have real choice in when you book, which is something not every school in the city offers. If you want to compare options across [all Limassol driving schools](/en/driving-schools/limassol), you can do that easily before you decide.
+
+Now, the honest part. There is no website for this school, at least not one we could find. That means we cannot tell you exactly what courses they run, what their prices look like, or what types of licences they cover. Some smaller, local schools in Cyprus work this way. They rely on word of mouth and phone calls rather than online pages. It is a bit old-school, but it does not mean the teaching is poor. It just means you will need to pick up the phone to get the details you need.
+
+You can reach them on +357 99 624 531. A quick call should tell you what you need to know. Ask about lesson packages, theory support, and how long the waiting list is. With only three public reviews, this school is either new, or simply not the type to chase online feedback. Either way, a direct conversation will give you a clearer picture than any webpage would.
+
+If Leonidas Tsappas Driving School does not feel like the right fit after your call, there are other solid choices nearby. You could look at the [previous school on our list](/en/driving-schools/driving-school-36ee0b) or check out [Maria's Driving School](/en/driving-schools/maria-s-driving-school-9a3d2b), which is the next one in line. Both are based in Limassol and worth a look. Our [main site](/en) also has tools to help you filter schools by rating, hours, and location across the whole island.
+
+For a small school with a perfect score and long weekday hours, Leonidas Tsappas Driving School deserves at least a phone call. Go in with your questions ready and see what they say.

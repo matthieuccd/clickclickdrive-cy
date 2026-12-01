@@ -348,6 +348,16 @@ async function SchoolView({
                       {school.phone_e164}
                     </a>
                   </dd>
+                  {school.phone2_e164 && (
+                    <dd className="mt-1">
+                      <a
+                        href={`tel:${school.phone2_e164}`}
+                        className="text-base font-bold text-brand hover:text-brand-dark"
+                      >
+                        {school.phone2_e164}
+                      </a>
+                    </dd>
+                  )}
                 </div>
               )}
               {school.website && (

@@ -19,6 +19,8 @@ export interface DrivingSchool {
   name_el: string | null;
   name_en: string | null;
   phone_e164: string | null;
+  /** Second number, only for schools that have two. */
+  phone2_e164?: string | null;
   website: string | null;
   location: {
     lat: number;
